@@ -66,4 +66,5 @@ Software in this repository: MIT (see `LICENSE`). Derived data tables are licens
 
 An, F., Ma, X., Shen, N., He, Y., Hao, Y., Jiang, L. and Duan, J. (2026). *AquaGeom-Audit: auditing geometric identifiability boundaries in non-visual aquatic monitoring from turbid trajectories to benthic traces*. Software version 1.0.0, MIT License. https://github.com/Annwhale/aquageom-audit
 
-The Zenodo archival DOI is added here once the record is published.
+Archived release (same tree as tag `v1.0.0`): https://doi.org/10.5281/zenodo.25077391
+All versions: https://doi.org/10.5281/zenodo.25077390
