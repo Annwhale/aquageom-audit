@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aquageom-audit"
+version = "1.0.0"
+description = "AquaGeom-Audit: Open-source toolkit for auditing geometric identifiability boundaries in non-visual aquatic monitoring"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+  {name = "Fenghe An"}
+]
+keywords = [
+  "ecological-informatics",
+  "aquatic-monitoring",
+  "trajectory-analysis",
+  "underwater-calibration",
+  "bioturbation",
+  "morphometrics"
+]
+dependencies = [
+  "numpy>=1.24",
+  "scipy>=1.10",
+  "pandas>=2.0",
+  "scikit-learn>=1.3",
+  "matplotlib>=3.7",
+  "opencv-python-headless>=4.8"
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4"]
+
+[project.scripts]
+aquageom-audit = "aquageom_audit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["aquageom_audit*"]
